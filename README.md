@@ -43,7 +43,7 @@
 | ⚡ | **Paymeter NG** | Prepaid electricity tokens and bill payments, with multi-meter support and PDF receipts | [Google Play](https://play.google.com/store/apps/details?id=com.tm30Global.paymeter) · [App Store](https://apps.apple.com/ng/app/paymeter-ng/id6737909904) |
 | 🏦 | **Whitecrust** | Microfinance banking app | [Google Play](https://play.google.com/store/apps/details?id=com.tm30.whitecrustng) · [App Store](https://apps.apple.com/ng/app/whitecrust/id6754378446) |
 
-**Also shipped:** Ellington MFB Business (2,500+ businesses, ₦500M+ processed) · Adashi (10,000+ users) · Digital Financial Freedom
+**Also shipped:** Ellington MFB Business (2,500+ businesses, ₦500M+ processed) · Adashi (group savings) · Digital Financial Freedom
 
 > Most of this is client work in private repositories. I'm happy to walk through the architecture and code in an interview.
 
